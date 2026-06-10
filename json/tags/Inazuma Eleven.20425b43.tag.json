@@ -1,0 +1,27 @@
+{
+  "header": {
+    "description": "Karaoke Mugen Tag File",
+    "version": 1
+  },
+  "tag": {
+    "aliases": [
+      "Inazuma 11",
+      "Los Super Once"
+    ],
+    "i18n": {
+      "ara": "أبطال الكرة",
+      "eng": "Inazuma Eleven",
+      "ger": "Inazuma Eleven",
+      "jpn": "イナズマイレブン",
+      "por": "Super Onze",
+      "qro": "Inazuma Eleven",
+      "spa": "Inazuma Eleven"
+    },
+    "name": "Inazuma Eleven",
+    "repository": "My Custom Songs",
+    "tid": "20425b43-f361-424d-84d0-dc903b578c55",
+    "types": [
+      18
+    ]
+  }
+}

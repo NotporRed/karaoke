@@ -1,0 +1,36 @@
+{
+  "header": {
+    "description": "Karaoke Mugen Tag File",
+    "version": 1
+  },
+  "tag": {
+    "description": {
+      "bre": "Sevenadur internet, anime ha c'hoari video",
+      "eng": "Anime/Video Games/Internet culture",
+      "fre": "Culture internet, animé et jeu vidéo",
+      "ger": "Anime/ Videospiele/ Internetkultur",
+      "ita": "Anime/Videogiochi/Cultura di internet",
+      "jpn": "アニメ/ ビデオゲーム / ネット文化",
+      "pol": "Anime/Gry wideo/Kultura internetowa",
+      "por": "Anime/Videogames/Cultura da Internet",
+      "spa": "Anime/Videojuegos/Cultura de internet",
+      "tam": "அனிம்/வீடியோ கேம்கள்/இணைய பண்பாடு"
+    },
+    "i18n": {
+      "bre": "Geek / Otaku",
+      "eng": "Geek / Otaku",
+      "fre": "Geek / Otaku",
+      "ger": "Geek / Otaku",
+      "ita": "Geek / Otaku",
+      "pol": "Geek / Otaku",
+      "por": "Geek/Otaku",
+      "tam": "கீக் / ஓடாகு"
+    },
+    "name": "Geek / Otaku",
+    "repository": "My Custom Songs",
+    "tid": "c7db86a0-ff64-4044-9be4-66dd1ef1d1c1",
+    "types": [
+      16
+    ]
+  }
+}

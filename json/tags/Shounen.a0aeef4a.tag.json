@@ -1,0 +1,39 @@
+{
+  "header": {
+    "description": "Karaoke Mugen Tag File",
+    "version": 1
+  },
+  "tag": {
+    "aliases": [
+      "Shounen",
+      "しょうねん"
+    ],
+    "description": {
+      "eng": "Work targeting an audience of adolescent boys",
+      "fre": "Œuvre ciblant un public masculin adolescent",
+      "ger": "Werke gerichtet an männliche Jugendliche",
+      "ita": "Opera rivolta ad un pubblico di ragazzi adolescenti",
+      "pol": "Praca skierowana do dorastających chłopców",
+      "tam": "இளம் பருவ சிறுவர்களின் பார்வையாளர்களை குறிவைக்கும் வேலை"
+    },
+    "i18n": {
+      "bre": "Shônen",
+      "eng": "Shônen",
+      "fre": "Shônen",
+      "ger": "Shônen",
+      "ita": "Shounen",
+      "jpn": "少年",
+      "pol": "Shônen",
+      "por": "Shônen",
+      "qro": "Shônen",
+      "tam": "செனென்"
+    },
+    "name": "Shônen",
+    "repository": "My Custom Songs",
+    "short": "SHOUNEN",
+    "tid": "a0aeef4a-6428-45ff-a6e1-468b595930c2",
+    "types": [
+      12
+    ]
+  }
+}

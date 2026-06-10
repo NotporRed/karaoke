@@ -1,0 +1,27 @@
+{
+  "header": {
+    "description": "Karaoke Mugen Tag File",
+    "version": 1
+  },
+  "tag": {
+    "i18n": {
+      "bre": "Bloavezhioù 2010",
+      "dut": "2010s",
+      "eng": "2010s",
+      "fre": "Années 2010",
+      "ger": "2010er",
+      "ita": "Anni 2010",
+      "jpn": "2010年代",
+      "pol": "Lata 2010",
+      "por": "década de 2010",
+      "spa": "2010s",
+      "tam": "2010 கள்"
+    },
+    "name": "2010s",
+    "repository": "My Custom Songs",
+    "tid": "ae613721-1fbe-480d-ba6b-d6d0702b184d",
+    "types": [
+      9
+    ]
+  }
+}

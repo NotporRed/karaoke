@@ -1,0 +1,18 @@
+{
+  "header": {
+    "description": "Karaoke Mugen Tag File",
+    "version": 1
+  },
+  "tag": {
+    "i18n": {
+      "eng": "KMC"
+    },
+    "name": "KMC",
+    "repository": "My Custom Songs",
+    "tid": "a3e69301-4f5a-43fd-96d4-0a51b23f34ac",
+    "types": [
+      2,
+      8
+    ]
+  }
+}

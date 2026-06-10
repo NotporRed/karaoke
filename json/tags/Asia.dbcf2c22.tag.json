@@ -1,0 +1,39 @@
+{
+  "header": {
+    "description": "Karaoke Mugen Tag File",
+    "version": 1
+  },
+  "tag": {
+    "description": {
+      "bre": "Sonerezh eus broioù Azia (Japan, Korea ar Su, Sina hag all)",
+      "eng": "Music from Asian countries (Japan, South Korea, China, etc.)",
+      "fre": "Musiques venant des pays d'Asie (Japon, Corée du Sud, Chine, etc.)",
+      "ger": "Musik aus asiatischen Ländern (Japan, Südkorea, China, usw.)",
+      "ita": "Musica di nazioni asiatiche (Giappone, Corea del Sud, Cina, ecc.)",
+      "jpn": "アジア諸国よりの曲（日本、韓国、中国、、、）",
+      "pol": "Muzyka z krajów azjatyckich (Japonia, Korea Południowa, Chiny itp.)",
+      "por": "Música de países asiáticos (Japão, Coreia do Sul, China, etc.)",
+      "spa": "Música de países Asiáticos (Japón, Corea del Sur, China, etc.)",
+      "tam": "ஆசிய நாடுகளின் இசை (சப்பான், தென் கொரியா, சீனா போன்றவை)"
+    },
+    "i18n": {
+      "bre": "Azia",
+      "eng": "Asia",
+      "fre": "Asie",
+      "ger": "Asien",
+      "ita": "Asia",
+      "jpn": "アジア",
+      "pol": "Azja",
+      "por": "Ásia",
+      "spa": "Asia",
+      "tam": "ஆசியா"
+    },
+    "name": "Asia",
+    "noLiveDownload": true,
+    "repository": "My Custom Songs",
+    "tid": "dbcf2c22-524d-4708-99bb-601703633927",
+    "types": [
+      16
+    ]
+  }
+}

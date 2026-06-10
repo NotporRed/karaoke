@@ -1,0 +1,19 @@
+{
+  "header": {
+    "description": "Karaoke Mugen Tag File",
+    "version": 1
+  },
+  "tag": {
+    "i18n": {
+      "eng": "PlayStation 4"
+    },
+    "karafile_tag": "PS4",
+    "name": "Playstation 4",
+    "repository": "My Custom Songs",
+    "short": "PS4",
+    "tid": "248d92ee-8c02-43bc-86e2-cc6029883564",
+    "types": [
+      13
+    ]
+  }
+}
